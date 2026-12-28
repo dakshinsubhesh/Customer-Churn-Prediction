@@ -138,13 +138,17 @@ Based on the exploratory analysis and model findings:
 
 ## Project Structure
 
-```text
 Customer-Churn-Prediction/
-│
 ├── Customer_Churn_Analysis.ipynb
 ├── README.md
-└── requirements.txt
-```
+├── requirements.txt
+├── reports/
+│   └── Model_Evaluation_Report.md
+└── visualizations/
+    ├── churn_distribution.png
+    ├── churn_by_contract.png
+    ├── model_performance_comparison.png
+    └── random_forest_feature_importance.png
 
 ## 📊 Project Visualizations
 
@@ -174,7 +178,7 @@ Customer-Churn-Prediction/
    cd Customer-Churn-Prediction
    ```
 
-3. Install the required dependencies:
+3. Install the required dependencies (optional when using Google Colab, as most libraries are pre-installed):
 
    ```bash
    pip install -r requirements.txt
@@ -182,11 +186,13 @@ Customer-Churn-Prediction/
 
 4. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn).
 
-5. Open `Customer_Churn_Analysis.ipynb` in Google Colab or Jupyter Notebook.
+5. Open [Google Colab](https://colab.research.google.com/).
 
-6. Upload the dataset and update its file path if required.
+6. Select **File → Upload notebook** and upload `Customer_Churn_Analysis.ipynb`.
 
-7. Execute the notebook cells sequentially.
+7. Upload the downloaded dataset to the Colab environment and update the file path if required.
+
+8. Execute the notebook cells sequentially.
 
 ## Limitations and Future Improvements
 
