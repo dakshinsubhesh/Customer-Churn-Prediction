@@ -146,6 +146,20 @@ Customer-Churn-Prediction/
 └── requirements.txt
 ```
 
+## 📊 Project Visualizations
+
+### 1. Customer Churn Distribution
+![Churn Distribution](visualizations/churn_distribution.png)
+
+### 2. Churn by Contract Type
+![Churn by Contract](visualizations/churn_by_contract.png)
+
+### 3. Model Performance Comparison
+![Model Performance Comparison](visualizations/model_performance_comparison.png)
+
+### 4. Random Forest Feature Importance
+![Random Forest Feature Importance](visualizations/random_forest_feature_importance.png)
+
 ## How to Run
 
 1. Clone this repository:
